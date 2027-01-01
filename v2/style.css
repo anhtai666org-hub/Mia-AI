@@ -907,3 +907,5 @@ button{ -webkit-tap-highlight-color:transparent}
  .historyitem{gap:7px;padding:8px 10px}
  .historyitem small{font-size:10px}
 }
+
+[hidden]{display:none!important}
