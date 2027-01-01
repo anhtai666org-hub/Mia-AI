@@ -912,3 +912,51 @@ button{ -webkit-tap-highlight-color:transparent}
 
 /* Keep Mia and user avatar artwork in its original colors */
 .avatar img,.profile-avatar img,.top-avatar img,.welcome .orb img,.mia-avatar img{filter:none!important;}
+
+
+/* Avatar framing and backdrop placement */
+.topbar{height:48px;align-items:center}
+.top-avatar{width:44px!important;height:44px!important;min-width:44px!important;aspect-ratio:1/1;overflow:hidden!important;padding:0!important;flex:0 0 44px;display:grid!important;place-items:center}
+.top-avatar img{display:block!important;width:100%!important;height:100%!important;min-width:100%;min-height:100%;max-width:none!important;max-height:none!important;aspect-ratio:1/1;object-fit:cover!important;object-position:center!important;border-radius:50%!important;transform:none!important}
+.profile-avatar-wrap{position:relative;width:100px;height:100px;margin:0 auto 14px;display:grid;place-items:center}
+.profile-avatar{position:relative;width:88px!important;height:88px!important;aspect-ratio:1/1;flex:none;overflow:hidden!important;border-radius:50%!important;background-position:center!important;background-size:cover!important;background-repeat:no-repeat!important}
+.profile-avatar img{position:absolute;inset:0;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:cover!important;object-position:center!important;border-radius:50%!important}
+.avatar-edit{right:-1px!important;bottom:2px!important;z-index:3}
+.avatar-backdrop-edit{left:auto!important;right:-9px!important;top:-7px!important;bottom:auto!important;z-index:4;width:27px;height:27px;border:1px solid #555!important;border-radius:50%!important;background:#111!important;color:#fff!important}
+.profile-avatar.has-backdrop{background-color:#222}
+.profile-avatar-wrap:after{content:"";position:absolute;right:-13px;top:-11px;width:35px;height:35px;border:1px solid #555;border-radius:50%;pointer-events:none}
+/* Keep the canvas and custom wallpaper visible without a black veil */
+.chat{background:transparent!important;isolation:isolate}
+.chat:before{display:none!important;content:none!important}
+.chat:after{background:transparent!important;opacity:0!important}
+#chatwall,#chatwallvideo,.chat-wallpaper,.wallpaper-layer{pointer-events:none}
+.mia-network-canvas{opacity:.12!important;z-index:-1!important}
+.scrim{background:rgba(0,0,0,.38)!important;backdrop-filter:blur(2px)}
+/* Composer: attach on the left, input grows only in height */
+.composer{display:grid!important;grid-template-columns:44px minmax(0,1fr) 44px!important;align-items:end!important;gap:9px!important}
+.composerfoot,.tools{display:contents!important}
+#attachBtn{grid-column:1;grid-row:1;width:44px!important;height:44px!important;min-width:44px!important;align-self:end;order:0!important}
+#input{grid-column:2;grid-row:1;width:100%!important;min-width:0!important;max-width:100%!important;min-height:48px!important;max-height:180px!important;height:48px;resize:none;overflow-y:auto;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;border-radius:25px!important;align-self:end;order:0!important}
+#send{grid-column:3;grid-row:1;width:44px!important;height:44px!important;min-width:44px!important;align-self:end;order:0!important}
+#filelabel{grid-column:2;grid-row:2;position:static!important;display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;max-width:100%}
+.attachmenu{position:fixed!important;z-index:1000!important;max-width:calc(100vw - 24px)}
+.user .bubble{border-radius:26px!important;max-width:min(78%,700px)!important;overflow-wrap:anywhere;word-break:break-word;white-space:pre-wrap}
+.user .bubble:not(:has(br)):not(:has(img)){border-radius:26px!important}
+.user .bubble.long-message{border-radius:22px!important}
+.message{min-width:0}
+.message .bubble{min-width:0;overflow-wrap:anywhere}
+.drawer{z-index:1002!important}.scrim{z-index:1001!important}
+@media(max-width:650px){
+ .composer{grid-template-columns:42px minmax(0,1fr) 42px!important;gap:7px!important}
+ #attachBtn,#send{width:42px!important;height:42px!important;min-width:42px!important}
+ #input{font-size:14px!important;padding:12px 16px!important}
+ .user .bubble{max-width:88%!important;border-radius:24px!important}
+}
+
+
+.profile-avatar-wrap.has-backdrop{background-position:center;background-size:cover;background-repeat:no-repeat;border:1px solid #555;border-radius:24px;padding:5px;box-sizing:border-box}
+.profile-avatar-wrap.has-backdrop:after{content:"";position:absolute;inset:0;border:1px solid #7778;border-radius:23px;pointer-events:none}
+.profile-avatar-wrap.has-backdrop .profile-avatar{width:72px!important;height:72px!important;border:2px solid #ddd!important;background:rgba(10,10,10,.22)!important}
+.avatar-backdrop-edit{right:-10px!important;top:-10px!important;left:auto!important;bottom:auto!important}
+.avatar-edit{right:-8px!important;bottom:-8px!important}
+.user .bubble.long-message{border-radius:22px!important}
