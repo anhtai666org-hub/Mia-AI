@@ -833,7 +833,7 @@ body{letter-spacing:0}
 .chat{padding-top:24px;background:#090909!important}
 .chat:before{opacity:.13!important}
 .mia-network-canvas{opacity:.23!important;filter:grayscale(1)}
-.welcome .orb{filter:grayscale(1);background:#141414!important;border:1px solid #454545!important;box-shadow:none!important;border-radius:50%!important}
+.welcome .orb{filter:none;background:#141414!important;border:1px solid #454545!important;box-shadow:none!important;border-radius:50%!important}
 .welcome h1 span,.bubble a{color:#eee!important}
 .suggestions button{background:#101010;border:1px solid #383838;border-radius:999px;color:#ddd}
 .message{gap:0}
@@ -891,8 +891,8 @@ body{letter-spacing:0}
 button:active{transform:scale(.94)!important}
 button{ -webkit-tap-highlight-color:transparent}
 .drawer,.scrim,.draweraction,.historyitem,.iconbtn,.topicon,.top-avatar,.composer textarea,.bubble{transition:transform .28s cubic-bezier(.2,.8,.2,1),background .2s,border-color .2s,opacity .2s}
-.mia-boot{filter:grayscale(1)}
-.boot-mark,.boot-core,.boot-loader i{filter:grayscale(1)}
+.mia-boot{filter:none}
+.boot-mark,.boot-core,.boot-loader i{filter:none}
 @media(max-width:650px){
  .topbar{top:10px;left:12px;right:12px}
  .main{padding-top:52px}
@@ -909,3 +909,6 @@ button{ -webkit-tap-highlight-color:transparent}
 }
 
 [hidden]{display:none!important}
+
+/* Keep Mia and user avatar artwork in its original colors */
+.avatar img,.profile-avatar img,.top-avatar img,.welcome .orb img,.mia-avatar img{filter:none!important;}
